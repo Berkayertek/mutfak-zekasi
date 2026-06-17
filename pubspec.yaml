@@ -1,0 +1,38 @@
+name: mutfak_zekasi
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.1.1 
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  camera: ^0.11.0
+  google_mlkit_barcode_scanning: ^0.11.0
+  http: ^1.2.1
+  google_mlkit_text_recognition: ^0.12.0
+  image_picker: ^1.1.2
+  google_generative_ai: ^0.2.3 # This is the version we found works
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# This is the main section for Flutter-specific settings.
+flutter:
+  uses-material-design: true
+
+  # --- THE FIX IS HERE ---
+  # The 'assets' section belongs inside the 'flutter' section, like this.
+  assets:
+    - assets/

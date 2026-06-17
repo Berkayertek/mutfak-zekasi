@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "156653741637",
+    "project_id": "mutfak-zekasi",
+    "storage_bucket": "mutfak-zekasi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156653741637:android:adcf34c2cb4bde35ff252c",
+        "android_client_info": {
+          "package_name": "com.example.mutfak_zekasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyoj-ZgzTIvazsRK0BDd7bTL7_uLn7zQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156653741637:android:792450635b6fbfe0ff252c",
+        "android_client_info": {
+          "package_name": "com.example.mutfak_zekasi_yeni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyoj-ZgzTIvazsRK0BDd7bTL7_uLn7zQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
